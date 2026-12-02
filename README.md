@@ -1,8 +1,8 @@
 # Sprout & Season — a gardening game
 
-[![make.fun](https://make.fun/badge/competition/best-gardening-game-20261201-2200)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![make.fun](https://make.fun/badge/entry/orangesummertime/gardening-game-20261201)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![make.fun](https://make.fun/badge/repo/orangesummertime/gardening-game-20261201)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/orangesummertime/gardening-game-20261201/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/orangesummertime/gardening-game-20261201/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 An original 2D gardening game for the [best gardening game bounty](https://make.fun/bounty/best-gardening-game-20261201-2200) on make.fun. Grow a garden through four seasons in 28 days: plant seeds in four beds, water them with the watering can in your hand, and harvest ripe crops for coins — crops pay a bonus in their favourite season, so every planting is a choice between now and what the season rewards.
 
